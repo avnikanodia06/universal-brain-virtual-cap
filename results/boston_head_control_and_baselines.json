@@ -1,0 +1,307 @@
+{
+  "part1_same_layer_head_control": {
+    "layer_histogram": {
+      "1": 4,
+      "2": 4,
+      "3": 2,
+      "4": 3,
+      "5": 1,
+      "6": 3,
+      "7": 1,
+      "8": 1,
+      "9": 3,
+      "10": 2,
+      "11": 4
+    },
+    "intact": {
+      "live_left": {
+        "acc_4cls": 0.7234,
+        "acc_audvis": 0.9517,
+        "acc_vis_lr": 0.8615,
+        "acc_aud_lr": 0.7248
+      },
+      "ghost_right": {
+        "acc_4cls": 0.5368,
+        "acc_audvis": 0.8688,
+        "acc_vis_lr": 0.5564,
+        "acc_aud_lr": 0.5537
+      },
+      "recon": {
+        "raw_cos": 0.1797,
+        "trial_centered_cos": 0.0768,
+        "shuffled_ctrl_cos": 0.0001,
+        "ret_at_10": 1.0
+      }
+    },
+    "cut_28_phantom": {
+      "live_left": {
+        "acc_4cls": 0.5607,
+        "acc_audvis": 0.8826,
+        "acc_vis_lr": 0.6609,
+        "acc_aud_lr": 0.6151
+      },
+      "ghost_right": {
+        "acc_4cls": 0.4083,
+        "acc_audvis": 0.7892,
+        "acc_vis_lr": 0.5359,
+        "acc_aud_lr": 0.5806
+      },
+      "recon": {
+        "raw_cos": 0.2174,
+        "trial_centered_cos": 0.0431,
+        "shuffled_ctrl_cos": -0.0002,
+        "ret_at_10": 0.9066
+      }
+    },
+    "cut_28_same_layer_random_5seeds": {
+      "summary": {
+        "live_left_4cls": {
+          "mean": 0.7157,
+          "std": 0.0142,
+          "per_seed": [
+            0.7232,
+            0.7302,
+            0.7198,
+            0.6888,
+            0.7163
+          ]
+        },
+        "live_left_av": {
+          "mean": 0.9399,
+          "std": 0.0101,
+          "per_seed": [
+            0.9482,
+            0.9413,
+            0.9482,
+            0.9206,
+            0.9413
+          ]
+        },
+        "ghost_right_4cls": {
+          "mean": 0.486,
+          "std": 0.0217,
+          "per_seed": [
+            0.4984,
+            0.5021,
+            0.509,
+            0.4673,
+            0.4534
+          ]
+        },
+        "ghost_right_av": {
+          "mean": 0.8321,
+          "std": 0.0228,
+          "per_seed": [
+            0.8757,
+            0.8237,
+            0.8204,
+            0.8101,
+            0.8308
+          ]
+        },
+        "ghost_ctr_cos": {
+          "mean": 0.0793,
+          "std": 0.0202,
+          "per_seed": [
+            0.0712,
+            0.0646,
+            0.0545,
+            0.1037,
+            0.1025
+          ]
+        },
+        "ghost_ret10": {
+          "mean": 0.9952,
+          "std": 0.0097,
+          "per_seed": [
+            1.0,
+            1.0,
+            0.9758,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "seeds": [
+        {
+          "seed": 0,
+          "live_left": {
+            "acc_4cls": 0.7232,
+            "acc_audvis": 0.9482,
+            "acc_vis_lr": 0.8618,
+            "acc_aud_lr": 0.6832
+          },
+          "ghost_right": {
+            "acc_4cls": 0.4984,
+            "acc_audvis": 0.8757,
+            "acc_vis_lr": 0.57,
+            "acc_aud_lr": 0.586
+          },
+          "recon": {
+            "raw_cos": 0.167,
+            "trial_centered_cos": 0.0712,
+            "shuffled_ctrl_cos": 0.0005,
+            "ret_at_10": 1.0
+          }
+        },
+        {
+          "seed": 1,
+          "live_left": {
+            "acc_4cls": 0.7302,
+            "acc_audvis": 0.9413,
+            "acc_vis_lr": 0.826,
+            "acc_aud_lr": 0.6898
+          },
+          "ghost_right": {
+            "acc_4cls": 0.5021,
+            "acc_audvis": 0.8237,
+            "acc_vis_lr": 0.534,
+            "acc_aud_lr": 0.5591
+          },
+          "recon": {
+            "raw_cos": 0.1728,
+            "trial_centered_cos": 0.0646,
+            "shuffled_ctrl_cos": 0.0004,
+            "ret_at_10": 1.0
+          }
+        },
+        {
+          "seed": 2,
+          "live_left": {
+            "acc_4cls": 0.7198,
+            "acc_audvis": 0.9482,
+            "acc_vis_lr": 0.8684,
+            "acc_aud_lr": 0.6832
+          },
+          "ghost_right": {
+            "acc_4cls": 0.509,
+            "acc_audvis": 0.8204,
+            "acc_vis_lr": 0.5081,
+            "acc_aud_lr": 0.5649
+          },
+          "recon": {
+            "raw_cos": 0.1692,
+            "trial_centered_cos": 0.0545,
+            "shuffled_ctrl_cos": 0.0012,
+            "ret_at_10": 0.9758
+          }
+        },
+        {
+          "seed": 3,
+          "live_left": {
+            "acc_4cls": 0.6888,
+            "acc_audvis": 0.9206,
+            "acc_vis_lr": 0.8129,
+            "acc_aud_lr": 0.6836
+          },
+          "ghost_right": {
+            "acc_4cls": 0.4673,
+            "acc_audvis": 0.8101,
+            "acc_vis_lr": 0.5902,
+            "acc_aud_lr": 0.5603
+          },
+          "recon": {
+            "raw_cos": 0.1519,
+            "trial_centered_cos": 0.1037,
+            "shuffled_ctrl_cos": -0.0002,
+            "ret_at_10": 1.0
+          }
+        },
+        {
+          "seed": 4,
+          "live_left": {
+            "acc_4cls": 0.7163,
+            "acc_audvis": 0.9413,
+            "acc_vis_lr": 0.8332,
+            "acc_aud_lr": 0.6763
+          },
+          "ghost_right": {
+            "acc_4cls": 0.4534,
+            "acc_audvis": 0.8308,
+            "acc_vis_lr": 0.5069,
+            "acc_aud_lr": 0.5456
+          },
+          "recon": {
+            "raw_cos": 0.1685,
+            "trial_centered_cos": 0.1025,
+            "shuffled_ctrl_cos": -0.0002,
+            "ret_at_10": 1.0
+          }
+        }
+      ]
+    }
+  },
+  "part2_classical_baselines": {
+    "boston": {
+      "spline_meg_to_eeg60_ubm_EEG_to_MEG": {
+        "acc_4cls": 0.2009,
+        "acc_audvis": 0.4255
+      },
+      "spline_meg_to_eeg60_ubm_MEG_to_EEG": {
+        "acc_4cls": 0.1973,
+        "acc_audvis": 0.2838
+      },
+      "spline_meg_to_eeg19_ubm_EEG_to_MEG": {
+        "acc_4cls": 0.2561,
+        "acc_audvis": 0.4257
+      },
+      "spline_meg_to_eeg19_ubm_MEG_to_EEG": {
+        "acc_4cls": 0.1556,
+        "acc_audvis": 0.3632
+      },
+      "raw_signal_riemannian_19ch_EEG_to_MEG": {
+        "acc_4cls": 0.194,
+        "acc_audvis": 0.5433
+      }
+    },
+    "cambridge_4sub_587trials": {
+      "classical_spherical_spline_ubm_EEG_to_MEG": {
+        "mean_auc": 0.5365,
+        "per_sub": {
+          "sub-01": 0.5098,
+          "sub-02": 0.5221,
+          "sub-03": 0.5717,
+          "sub-04": 0.5425
+        },
+        "mean_3cls": 0.3359
+      },
+      "classical_spherical_spline_ubm_MEG_to_EEG": {
+        "mean_auc": 0.5004,
+        "per_sub": {
+          "sub-01": 0.3923,
+          "sub-02": 0.5831,
+          "sub-03": 0.4996,
+          "sub-04": 0.5266
+        }
+      },
+      "classical_riemannian_raw19_EEG_to_MEG": {
+        "mean_auc": 0.5549,
+        "per_sub": {
+          "sub-01": 0.4812,
+          "sub-02": 0.5344,
+          "sub-03": 0.5673,
+          "sub-04": 0.6367
+        }
+      },
+      "classical_riemannian_raw19_MEG_to_EEG": {
+        "mean_auc": 0.4975,
+        "per_sub": {
+          "sub-01": 0.5079,
+          "sub-02": 0.5435,
+          "sub-03": 0.5492,
+          "sub-04": 0.3896
+        }
+      },
+      "classical_riemannian_raw19_oracle_MEG_to_MEG": {
+        "mean_auc": 0.6479,
+        "per_sub": {
+          "sub-01": 0.6587,
+          "sub-02": 0.6049,
+          "sub-03": 0.7023,
+          "sub-04": 0.6256
+        }
+      }
+    }
+  },
+  "elapsed_sec": 531.8
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+data/
+cache/
+*.fif
+*.pt
+*.part
+*.egg-info/
+dist/
+build/
